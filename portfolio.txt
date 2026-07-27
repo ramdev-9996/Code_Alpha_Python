@@ -1,0 +1,5 @@
+Stock Portfolio Report
+------------------------
+AAPL - 20 shares = $3600
+
+Total Investment = $3600
